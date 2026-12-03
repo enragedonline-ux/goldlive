@@ -7,6 +7,7 @@ import Ticker from "@/components/Ticker";
 import PriceChart from "@/components/PriceChart";
 import WorldGoldPrices from "@/components/WorldGoldPrices";
 import AssetOrbitStatic, { type OrbitAsset } from "@/components/AssetOrbitStatic";
+import { AdsterraBanner320 } from "@/components/AdsterraBanner";
 import { getPrices } from "@/lib/prices";
 import { fmtPrice, fmtPriceExact, fmtPct } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
@@ -180,7 +181,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="ad"><div>ADVERTISEMENT</div></div>
+      <AdsterraBanner320 />
 
       <AssetOrbitStatic assets={orbitAssets} />
 

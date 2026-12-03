@@ -8,6 +8,7 @@ import Breadcrumbs, { type Crumb } from "@/components/Breadcrumbs";
 import Faq, { FaqJsonLd, type FaqItem } from "@/components/Faq";
 import WorldGoldPrices from "@/components/WorldGoldPrices";
 import WorldSilverPrices from "@/components/WorldSilverPrices";
+import { AdsterraBanner320 } from "@/components/AdsterraBanner";
 import { getPrices, type AssetPrice } from "@/lib/prices";
 import { fmtPriceExact, fmtPct } from "@/lib/format";
 
@@ -190,9 +191,7 @@ export default async function PricePage({ config }: { config: PricePageConfig })
         <LatestBlogPosts />
       </main>
 
-      <div className="ad">
-        <div>ADVERTISEMENT</div>
-      </div>
+      <AdsterraBanner320 />
 
       {config.showWorldGold !== false && <WorldGoldPrices />}
       <Footer />
