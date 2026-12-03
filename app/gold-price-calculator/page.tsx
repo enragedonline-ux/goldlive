@@ -8,7 +8,7 @@ import Faq, { FaqJsonLd } from "@/components/Faq";
 import LatestBlogPosts from "@/components/LatestBlogPosts";
 import WorldGoldPrices from "@/components/WorldGoldPrices";
 import GoldCalculator from "@/components/GoldCalculator";
-import { AdsterraBanner320 } from "@/components/AdsterraBanner";
+import { AdsterraBanner320, AdsterraBanner300, AdsterraNative } from "@/components/AdsterraBanner";
 import { GOLD_PAGES } from "@/lib/registry-gold";
 import { pricePageMetadata } from "@/lib/page-meta";
 import { getPrices } from "@/lib/prices";
@@ -122,6 +122,8 @@ export default async function GoldPriceCalculatorPage() {
       </main>
 
       <AdsterraBanner320 />
+      <AdsterraBanner300 />
+      <AdsterraNative />
 
       <WorldGoldPrices />
       <Footer />

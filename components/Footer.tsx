@@ -1,6 +1,9 @@
+import { AdsterraBanner468 } from "./AdsterraBanner";
+
 export default function Footer() {
   return (
     <footer>
+      <AdsterraBanner468 />
       <div className="foot-grid">
         <div>
           <h5>GOLDRATETODAY.</h5>

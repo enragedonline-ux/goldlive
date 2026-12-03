@@ -2,6 +2,7 @@ import ThemeToggle from "./ThemeToggle";
 import MarketBar from "./MarketBar";
 import SearchBox from "./SearchBox";
 import TranslateWidget from "./TranslateWidget";
+import { AdsterraBanner728 } from "./AdsterraBanner";
 
 const NAV = [
   { href: "/gold-price-today", label: "Gold", key: "gold" },
@@ -34,6 +35,7 @@ export default function Header({ active = "gold" }: { active?: string }) {
           <ThemeToggle />
         </div>
       </header>
+      <AdsterraBanner728 />
     </>
   );
 }
