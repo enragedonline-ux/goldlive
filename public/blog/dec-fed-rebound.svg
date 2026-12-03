@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="800" height="480" fill="#FAF8F2" rx="16"/>
+  <text x="400" y="45" text-anchor="middle" font-size="26" font-weight="700" fill="#1a1a1a">Gold's December Rebound in Numbers</text>
+  <rect x="40" y="80" width="220" height="240" fill="#e3f2fd" rx="12"/>
+  <text x="150" y="115" text-anchor="middle" font-size="17" font-weight="700" fill="#1565c0">NOV 25 LOW</text>
+  <text x="150" y="152" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">$3,536 / oz</text>
+  <text x="60" y="190" font-size="14" fill="#1a1a1a">Lowest in 14 months —</text>
+  <text x="60" y="215" font-size="14" fill="#1a1a1a">the floor of the</text>
+  <text x="60" y="240" font-size="14" fill="#1a1a1a">November sell-off.</text>
+  <rect x="290" y="80" width="220" height="240" fill="#e8f5e9" rx="12"/>
+  <text x="400" y="115" text-anchor="middle" font-size="17" font-weight="700" fill="#2e7d32">DEC 2 SPOT</text>
+  <text x="400" y="152" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">~$3,660 / oz</text>
+  <text x="310" y="190" font-size="14" fill="#1a1a1a">Up about 1.5% on the</text>
+  <text x="310" y="215" font-size="14" fill="#1a1a1a">day after the ADP</text>
+  <text x="310" y="240" font-size="14" fill="#1a1a1a">jobs miss.</text>
+  <rect x="540" y="80" width="220" height="240" fill="#fff3e0" rx="12"/>
+  <text x="650" y="115" text-anchor="middle" font-size="17" font-weight="700" fill="#e65100">ADP PAYROLLS</text>
+  <text x="650" y="152" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">+76K jobs</text>
+  <text x="560" y="190" font-size="14" fill="#1a1a1a">vs about 80K expected</text>
+  <text x="560" y="215" font-size="14" fill="#1a1a1a">— October revised</text>
+  <text x="560" y="240" font-size="14" fill="#1a1a1a">down to 67K.</text>
+  <text x="400" y="380" text-anchor="middle" font-size="15" fill="#666">Spot gold, December 2026 — about 3.5% above the November 25 low.</text>
+  <text x="400" y="410" text-anchor="middle" font-size="15" fill="#666">Illustrative, not financial advice.</text>
+</svg>

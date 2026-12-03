@@ -1601,6 +1601,87 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "gold-rebounds-to-3660-before-december-fed-meeting",
+    title: "Gold Rebounds to $3,660 Before the December Fed Meeting: ADP Miss, NFP Friday, and the Dec 9 Decision | GoldRateToday",
+    h1: "Gold Rebounds to $3,660 Before the December Fed Meeting: ADP Miss, NFP Friday, and the Dec 9 Decision",
+    excerpt:
+      "Spot gold climbed about 1.5% to $3,660 on December 2 after a softer-than-expected ADP jobs report, and the metal is now about 3.5% above its November 25 low. With Friday's payrolls and the December 8–9 Fed meeting ahead, here is what decides the next move. Read more.",
+    tag: "Gold News",
+    date: "Dec 3, 2026",
+    dateISO: "2026-12-03",
+    readingMins: 8,
+    sections: [
+      {
+        heading: "The rebound in numbers: $3,536 to $3,660 in eight days",
+        paragraphs: [
+          "Spot gold is trading near $3,660 an ounce on Thursday, December 3, after climbing about 1.5% on Wednesday to $3,660.96 by late afternoon in New York — and briefly touching near $3,680 intraday. The metal has now recovered about 3.5% from its low of $3,535.80 on November 25, and it is holding above $3,600 for a second week after breaking below it in the November sell-off. If you check the <a href=\"/gold-price-today/\">live gold price</a> this morning, the direction has flipped from last week's slide: buyers are back, at least for now.",
+          "The trigger was the ADP private payrolls report. US employers added 76,000 jobs in November, below the roughly 80,000 economists expected, and October's figure was revised down to 67,000 from 86,000. A softer labour market raises questions about how far the Federal Reserve can keep tightening, and gold — which pays no interest — benefits whenever the market trims its rate-hike bets. The same report that lifted gold also pushed silver about 2.5% higher on the day.",
+          "The scale of the recovery is worth keeping in proportion. Gold is still about 32% below its January all-time high of $5,405, and a month ago, on November 2, it traded near $3,970. November still ended as the metal's third consecutive monthly loss. What changed this week is the direction of travel: after falling for most of November, gold has now put a floor near $3,536 and a bounce to $3,660 under it — and the next two data points, Friday's payrolls and the December 8–9 Fed meeting, will test whether that floor holds.",
+          "<figure class=\"blog-fig\"><img src=\"/blog/dec-fed-rebound.svg\" alt=\"Gold's December rebound: $3,536 low on Nov 25, about $3,660 on Dec 2 after the ADP jobs miss, up about 3.5% in eight days\" loading=\"lazy\"/><figcaption>Eight days, one jobs report: from the November 25 low to $3,660 — illustrative, not financial advice</figcaption></figure>",
+        ],
+        bullets: [
+          "Spot gold: near $3,660 an ounce on December 3, up about 1.5% on December 2 and briefly near $3,680",
+          "November 25 low: $3,535.80 — the metal is about 3.5% above it in eight days",
+          "ADP payrolls: +76,000 in November vs about 80,000 expected; October revised down to 67,000 from 86,000",
+          "January all-time high: $5,405 — gold is still about 32% below it, and November was its third straight monthly loss",
+        ],
+      },
+      {
+        heading: "Why a soft jobs number lifts gold",
+        paragraphs: [
+          "Gold pays no interest, so its biggest rival is the return on safe dollar assets. When a jobs report comes in soft, traders trim the path they expect for interest rates — and every basis point trimmed makes holding metal slightly less costly by comparison. The ADP miss did exactly that: it did not change the December meeting's expected outcome, but it took the edge off the 'higher for longer' story that has pressed gold down all autumn. Our guide to <a href=\"/blog/what-affects-gold-price/\">what affects the gold price</a> explains the rate link in depth.",
+          "The December hike itself is still almost fully priced: swaps markets put a 25-basis-point rise on December 9 at about 91%, with a roughly 9% chance of a larger 50-point move, and prediction markets put the 25-point move at about 93–95%. The dollar is at a 21-month high and the 10-year Treasury yield is above 5%, so the forces that drove gold down in November have not gone away — the ADP report only slowed them. That is why the bounce is a recovery inside a hawkish backdrop, not a reversal of it.",
+          "The next test comes fast. Initial jobless claims land on Thursday, and the official November payrolls report follows on Friday — economists expect about 90,000 new jobs with unemployment steady at 4.1%. A second soft print would strengthen the case that the labour market is cooling and give gold more room; a strong print would hand the hawks their argument back and put $3,600 back under pressure. One analyst put the near-term range at $3,600–$3,700 until Friday's report, and the metal is trading inside it now.",
+        ],
+      },
+      {
+        heading: "The Fed picture into December 8–9",
+        paragraphs: [
+          "The FOMC meets December 8–9, with the decision due Wednesday, December 9 at 2:00 PM Eastern, followed by a new dot plot and a press conference at 2:30 PM. The policy rate stands at 3.75–4.00% after the October 27–28 hold, a 10–2 vote in which Governors Cook and Hammack dissented in favour of a hike. The <a href=\"https://www.federalreserve.gov/\">Federal Reserve</a> publishes the calendar, and the <a href=\"https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html\">CME FedWatch tool</a> turns futures prices into the odds.",
+          "The data since October has backed the hawks more than the doves. The October jobs report beat expectations at +165,000 payrolls with unemployment at 4.1%, October CPI rose 0.4% on the month with core at 0.3%, and October PPI rose 0.3% on the month and 6.5% year on year — the largest 12-month rise since November 2022. The minutes of the October meeting, released November 18, show almost all participants believed further rate hikes were needed, and a few said a move larger than 25 basis points could be considered in December. Fed Governor Christopher Waller has publicly floated the 50-point option.",
+          "What matters on December 9 is not only the size of the move but the message around it. The new dot plot shows where officials see rates heading in 2027, and markets are already pricing a roughly 72% chance of another quarter-point hike in January. If the dots and the press conference suggest December is the last hike of this round, the dollar could ease and gold's pressure lifts; if they point to more tightening in 2027, the November story resumes. Our <a href=\"/blog/gold-price-after-december-fed-decision/\">December decision guide</a> maps the three scenarios in detail.",
+        ],
+      },
+      {
+        heading: "Levels and the calendar: $3,600, $3,700 and $4,000",
+        paragraphs: [
+          "Technically, gold is sitting in a narrow band. The $3,600 level is the floor that broke in November and was reclaimed on November 23; the $3,700 level is the top of the range analysts expect it to trade in until Friday's payrolls. Above that, the bigger marker is $4,000 — the level gold needs to recover to signal a real improvement in its outlook. Below $3,600, the risk is a further slide toward $3,500. The metal is trading near $3,660, almost exactly in the middle of its range, waiting for a reason to pick a direction.",
+          "The calendar gives it three reasons in eight days. Jobless claims on Thursday and the payrolls report on Friday decide whether the labour market is cooling or merely pausing. The FOMC decision on Wednesday, December 9 decides the rate path, with the dot plot and press conference carrying as much weight as the hike itself. And the next consumer-price report lands December 10, the day after the decision, so the market will judge the hike with fresh inflation data in hand almost immediately.",
+          "For buyers in Pakistan, the local rate is moving on its own clock. The All Pakistan Sarafa Gems and Jewellers Association (APSGJA) fixed 24K gold at Rs386,936 per tola on December 1, and the <a href=\"/gold-price-in-pakistan/\">Pakistan city pages</a> show the official local rate as the headline, with the live spot value as a reference. The <a href=\"/gold-price-calculator/\">gold price calculator</a> turns the live rate into a per-tola and per-gram figure for the purity you are buying, and the <a href=\"/gold-price-chart/\">gold price chart</a> shows where spot stands against the levels above. This is not financial advice; it is a framework for reading a rebound without mistaking it for a bottom.",
+          "<figure class=\"blog-fig\"><img src=\"/blog/dec-fed-levels.svg\" alt=\"The levels that matter into Dec 9: $4,000 to change the outlook, $3,700 top of the range, $3,600 the floor, $3,500 the risk below it\" loading=\"lazy\"/><figcaption>The levels that matter — $4,000 above, $3,600 below, and $3,660 in the middle, illustrative, not financial advice</figcaption></figure>",
+        ],
+        bullets: [
+          "$3,600: the floor — broke in November, reclaimed November 23; a break below risks $3,500",
+          "$3,700: the top of the near-term range until Friday's payrolls",
+          "$4,000: the level gold needs to recover to improve its technical outlook",
+          "Calendar: claims Thursday, payrolls Friday, FOMC decision Wednesday December 9, CPI December 10",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the gold price today?",
+        a: "Spot gold is trading near $3,660 an ounce as of December 3, 2026, up about 1.5% on December 2 after the ADP jobs report. The live gold price page updates every minute during market hours, and retail quotes sit above spot once dealer premiums are added.",
+      },
+      {
+        q: "Why did gold rise on December 2?",
+        a: "The ADP private payrolls report came in softer than expected — 76,000 jobs in November against about 80,000 forecast, with October revised down to 67,000. A softer labour market trims expectations for how far the Fed will keep raising rates, which lifts gold, a non-yielding asset.",
+      },
+      {
+        q: "When is the Fed's next decision?",
+        a: "The FOMC meets December 8–9, 2026, with the decision due Wednesday, December 9 at 2:00 PM Eastern, followed by a new dot plot and a press conference at 2:30 PM. Markets price about a 91–95% chance of a 25-basis-point hike.",
+      },
+      {
+        q: "Could gold fall back below $3,600?",
+        a: "Yes. The metal broke below $3,600 in November to a 14-month low, and a strong payrolls report on Friday or a hawkish Fed message on December 9 could put it back under pressure. A break below $3,600 raises the risk of a move toward $3,500.",
+      },
+      {
+        q: "What is the gold rate in Pakistan today?",
+        a: "The APSGJA fixed 24K gold at Rs386,936 per tola on December 1. The local rate is fixed once a day and sits above the spot conversion because it carries import cost, dealer margin and the open-market dollar rate.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);
