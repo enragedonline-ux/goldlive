@@ -1682,6 +1682,85 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "gold-holds-3783-after-fed-hike-december-2026",
+    title:
+      "Gold Holds $3,783 After the Fed Hikes 25bps: What the December Decision Changes | GoldRateToday",
+    h1: "Gold Holds $3,783 After the Fed Hikes 25bps: What the December Decision Changes",
+    excerpt:
+      "The Fed raised rates 25 basis points to 4.00–4.25% on December 9, unanimously, and signalled more hikes in 2027 — yet spot gold held near $3,783. Here is why the hike did not hurt gold, the levels that matter now, and what today's CPI could change. Read more.",
+    tag: "Gold News",
+    date: "Dec 10, 2026",
+    dateISO: "2026-12-10",
+    readingMins: 8,
+    sections: [
+      {
+        heading: "The decision in numbers: 25bps, 12–0, and a hawkish dot plot",
+        paragraphs: [
+          "The Federal Open Market Committee raised the federal funds target range by 25 basis points on Wednesday, December 9, to 4.00–4.25%, from 3.75–4.00%, in a unanimous 12–0 vote. It is the second hike of 2026 after September's move, with October a pause, and it came despite President Trump's repeated calls for cuts. The new dot plot puts the median policy rate at 4.6% by the end of 2027, up from 4.1% — officials now project at least two more quarter-point rises next year.",
+          "The hike itself surprised nobody — it was almost fully priced — but the message around it was hawkish. Chair Kevin Warsh called inflation too high, and the projections revised both inflation and growth higher for next year. Futures markets now price about a 75% chance of another 25-point hike at the next meeting in late January. Our <a href=\"/blog/gold-price-after-december-fed-decision/\">December decision guide</a> mapped the three scenarios before the meeting; the outcome was the hawkish one.",
+          "<figure class=\"blog-fig\"><img src=\"/blog/fed-hike-reaction.svg\" alt=\"The Fed decision in numbers: rate 4.00-4.25% after a 25-point hike, spot gold near $3,783, 10-year real yield down to 2.81% from 2.88%\" loading=\"lazy\"/><figcaption>The decision in numbers — a hawkish hike gold shrugged off, illustrative, not financial advice</figcaption></figure>",
+        ],
+        bullets: [
+          "Fed funds target: 4.00–4.25% (from 3.75–4.00%), a 25-basis-point hike",
+          "Vote: 12–0, unanimous — the second hike of 2026 after September",
+          "Dot plot median: 4.6% by end-2027, up from 4.1%",
+          "At least two more quarter-point hikes signalled for 2027",
+        ],
+      },
+      {
+        heading: "Why a hike did not hurt gold: priced in, and real yields fell",
+        paragraphs: [
+          "Gold's first move was up, not down. Spot spiked to about $3,854 an ounce — a three-week high, the highest since November 18 — within minutes of the decision, then gave back the gain and traded near $3,783 by Thursday morning, up $2.60 from before the decision. The intraday low was about $3,723–$3,736, and the front-month COMEX contract settled 0.13% higher at $3,776.10. Silver did not hold up as well, sliding about 3% to near $45.55.",
+          "The textbook says a rate hike should hurt gold, and our guide to <a href=\"/blog/what-affects-gold-price/\">what affects the gold price</a> explains why: higher rates raise the return on safe dollar assets, and gold pays nothing. This time the textbook lost for a simple reason — the hike was already in the price, and the number that actually moved was the real yield. The 10-year real yield fell to 2.81% from 2.88% on the day, which is the number gold traders watch more closely than the policy rate itself. The dollar also eased from its 21-month high in the first reaction, though it firmed again on Thursday.",
+          "The NFP shock is now the backstory, not the story. November payrolls printed -6,000 against about 90,000 expected and gold whipsawed about $140 in a session — but the Fed's answer was to hike anyway and signal more. A weak jobs print trims the rate path at the margin; it does not stop a central bank that has decided inflation is too high. If you check the <a href=\"/gold-price-today/\">live gold price</a> now, the whipsaw is over — the metal is waiting on the next data point, not the last one.",
+        ],
+      },
+      {
+        heading: "Levels now: $3,800–$3,825 above, $3,735–$3,745 below",
+        paragraphs: [
+          "Technically, gold is sitting in a tight band drawn by the decision itself. Resistance sits at $3,800–$3,825, the zone the post-decision spike failed to hold above; a sustained move through $3,825 would be the first sign the hawkish message is losing its grip. Support is $3,735–$3,745, the zone buyers defended after the intraday dip to about $3,723. Between them, $3,780 is the pivot — the level gold has held since the decision.",
+          "The range is narrow, and that is the point: the market has priced the hike and is waiting for the next reason to move. That reason arrives fast — the November consumer-price report lands today, Thursday, December 10, at 1:30 PM Eastern (6:30 PM PKT). A hot CPI print would strengthen the hawks' case and put $3,735 back under pressure; a soft one would give gold the excuse to test $3,800 again.",
+          "<figure class=\"blog-fig\"><img src=\"/blog/fed-hike-levels.svg\" alt=\"The levels after the hike: resistance $3,800-$3,825, pivot $3,780, support $3,735-$3,745\" loading=\"lazy\"/><figcaption>The levels that matter — $3,825 above, $3,735 below, and $3,780 in the middle, illustrative, not financial advice</figcaption></figure>",
+        ],
+        bullets: [
+          "$3,800–$3,825: resistance — the post-decision spike failed to hold above it",
+          "$3,780: the pivot — the level gold has held since the decision",
+          "$3,735–$3,745: support — buyers defended this zone after the dip",
+          "Next test: November CPI today, December 10, 6:30 PM PKT",
+        ],
+      },
+      {
+        heading: "The Pakistan angle: Rs398,436 a tola, and CPI at 18:30 PKT",
+        paragraphs: [
+          "For buyers in Pakistan, the local rate moved on its own clock. The All Pakistan Sarafa Gems and Jewellers Association (APSGJA) fixed 24K gold at Rs398,436 per tola on December 9, down Rs2,100 from Rs400,536 on December 8 — with 10 grams at Rs341,594. The December 10 APSGJA rate had not been confirmed by the mainstream outlets at the time of writing, so the December 9 figure is the latest verified local rate. The <a href=\"/gold-price-in-pakistan/\">Pakistan city pages</a> show the official local rate as the headline, with the live spot value as a reference, and the <a href=\"/gold-price-calculator/\">gold price calculator</a> turns the live rate into a per-tola and per-gram figure for the purity you are buying.",
+          "The gap between the local rate and the spot conversion is the usual story — import cost, dealer margin and the open-market dollar, not the interbank one. With the Fed now signalling more hikes in 2027 and the dollar firm, the local rate's next move depends as much on the rupee as on the ounce. Today's CPI print, due at 6:30 PM PKT, is the first test of the new rate path, and the <a href=\"/gold-price-chart/\">gold price chart</a> shows where spot stands against the levels above. This is not financial advice; it is a framework for reading a hike that gold shrugged off — and for knowing what would change the shrug.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What did the Fed decide on December 9?",
+        a: "The FOMC raised the federal funds target range by 25 basis points to 4.00–4.25%, in a unanimous 12–0 vote. It was the second hike of 2026, and the new dot plot puts the median rate at 4.6% by the end of 2027, signalling at least two more hikes next year.",
+      },
+      {
+        q: "Why didn't gold fall after the rate hike?",
+        a: "The hike was almost fully priced in, so the market's attention was on the message — and the number that moved was the 10-year real yield, which fell to 2.81% from 2.88%. Lower real yields make holding non-yielding gold less costly, which is why spot held near $3,783 instead of selling off.",
+      },
+      {
+        q: "What is the gold price today?",
+        a: "Spot gold is trading near $3,783 an ounce as of December 10, 2026, after spiking to about $3,854 and dipping to about $3,723 around the Fed decision. The live gold price page updates every minute during market hours.",
+      },
+      {
+        q: "What is the gold rate in Pakistan today?",
+        a: "The APSGJA fixed 24K gold at Rs398,436 per tola on December 9, down Rs2,100 from December 8, with 10 grams at Rs341,594. The December 10 rate had not been confirmed by mainstream outlets at the time of writing. The local rate sits above the spot conversion because it carries import cost, dealer margin and the open-market dollar rate.",
+      },
+      {
+        q: "What happens next for gold?",
+        a: "The US November CPI report lands today, December 10, at 1:30 PM Eastern (6:30 PM PKT). A hot print would back the Fed's hawkish message and pressure gold toward $3,735; a soft print would open another test of $3,800. Above $3,825 the outlook improves; below $3,735 the post-hike hold fails.",
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);
