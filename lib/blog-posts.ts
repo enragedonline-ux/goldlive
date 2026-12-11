@@ -1733,7 +1733,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "The Pakistan angle: Rs398,436 a tola, and CPI at 18:30 PKT",
         paragraphs: [
-          "For buyers in Pakistan, the local rate moved on its own clock. The All Pakistan Sarafa Gems and Jewellers Association (APSGJA) fixed 24K gold at Rs398,436 per tola on December 9, down Rs2,100 from Rs400,536 on December 8 — with 10 grams at Rs341,594. The December 10 APSGJA rate had not been confirmed by the mainstream outlets at the time of writing, so the December 9 figure is the latest verified local rate. The <a href=\"/gold-price-in-pakistan/\">Pakistan city pages</a> show the official local rate as the headline, with the live spot value as a reference, and the <a href=\"/gold-price-calculator/\">gold price calculator</a> turns the live rate into a per-tola and per-gram figure for the purity you are buying.",
+          "For buyers in Pakistan, the local rate moved on its own clock. The All Pakistan Sarafa Gems and Jewellers Association (APSGJA) fixed 24K gold at Rs398,436 per tola on December 9, down Rs2,100 from Rs400,536 on December 8 — with 10 grams at Rs341,594. The APSGJA then fixed 24K gold at Rs400,636 per tola on December 10, up Rs2,200, with 10 grams at Rs343,480 — before the sharp fall on December 11, when it dropped Rs11,500 to Rs389,136 per tola. The <a href=\"/gold-price-in-pakistan/\">Pakistan city pages</a> show the official local rate as the headline, with the live spot value as a reference, and the <a href=\"/gold-price-calculator/\">gold price calculator</a> turns the live rate into a per-tola and per-gram figure for the purity you are buying.",
           "The gap between the local rate and the spot conversion is the usual story — import cost, dealer margin and the open-market dollar, not the interbank one. With the Fed now signalling more hikes in 2027 and the dollar firm, the local rate's next move depends as much on the rupee as on the ounce. Today's CPI print, due at 6:30 PM PKT, is the first test of the new rate path, and the <a href=\"/gold-price-chart/\">gold price chart</a> shows where spot stands against the levels above. This is not financial advice; it is a framework for reading a hike that gold shrugged off — and for knowing what would change the shrug.",
         ],
       },
@@ -1753,11 +1753,70 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "What is the gold rate in Pakistan today?",
-        a: "The APSGJA fixed 24K gold at Rs398,436 per tola on December 9, down Rs2,100 from December 8, with 10 grams at Rs341,594. The December 10 rate had not been confirmed by mainstream outlets at the time of writing. The local rate sits above the spot conversion because it carries import cost, dealer margin and the open-market dollar rate.",
+        a: "The APSGJA fixed 24K gold at Rs398,436 per tola on December 9, down Rs2,100 from December 8, with 10 grams at Rs341,594. It rose to Rs400,636 per tola on December 10, then fell Rs11,500 to Rs389,136 on December 11. The local rate sits above the spot conversion because it carries import cost, dealer margin and the open-market dollar rate.",
       },
       {
         q: "What happens next for gold?",
         a: "The US November CPI report lands today, December 10, at 1:30 PM Eastern (6:30 PM PKT). A hot print would back the Fed's hawkish message and pressure gold toward $3,735; a soft print would open another test of $3,800. Above $3,825 the outlook improves; below $3,735 the post-hike hold fails.",
+      },
+    ],
+  },
+  {
+    slug: "gold-crashes-11500-pakistan-december-11-2026",
+    title:
+      "Gold Crashes Rs11,500 in Pakistan as Spot Falls $115 to $3,666 | GoldRateToday",
+    h1: "Gold Crashes Rs11,500 in Pakistan as Spot Falls $115 to $3,666",
+    excerpt:
+      "One day after holding $3,783 through the Fed hike, gold broke down: spot fell $115 to $3,666 and Pakistan's APSGJA rate dropped Rs11,500 to Rs389,136 per tola. Here is what changed, and the levels that matter now. Read more.",
+    tag: "Gold News",
+    date: "Dec 11, 2026",
+    dateISO: "2026-12-11",
+    readingMins: 6,
+    sections: [
+      {
+        heading: "The crash in numbers: -$115 spot, -Rs11,500 a tola",
+        paragraphs: [
+          "Gold's post-Fed hold lasted one day. On Friday, December 11, international gold fell $115 to $3,666 an ounce, and Pakistan's local rate followed hard: the All Pakistan Sarafa Gems and Jewellers Association (APSGJA) fixed 24K gold at Rs389,136 per tola, down Rs11,500 from Thursday's Rs400,636, with 10 grams at Rs333,621, down Rs9,859. Silver fell with it — down $2.47 to $42.91 an ounce internationally, and Rs247 to Rs4,769 per tola locally.",
+          "The move breaks the setup in <a href=\"/blog/gold-holds-3783-after-fed-hike-december-2026/\">our December 10 post</a>, where spot held near $3,783 after the Fed's 25-basis-point hike to 4.00–4.25%. The support zone named there, $3,735–$3,745, has now given way — $3,666 is well below it, which is why this is a breakdown and not a dip inside the range.",
+        ],
+        bullets: [
+          "Spot gold: $3,666/oz, down $115 on December 11",
+          "APSGJA 24K: Rs389,136 per tola, down Rs11,500 (10g Rs333,621)",
+          "22K 10 grams: Rs305,830; silver Rs4,769 per tola, down Rs247",
+          "Thursday's rate was Rs400,636 — the whole week's gain is gone",
+        ],
+      },
+      {
+        heading: "Why it fell: the dollar, and a Fed that signalled more",
+        paragraphs: [
+          "Friday was gold's second consecutive down session, heading for a weekly loss, with a stronger US dollar doing most of the damage — the dollar was on course for its seventh consecutive weekly gain. A stronger dollar makes dollar-priced gold more expensive for buyers in every other currency, and it is the channel our guide to <a href=\"/blog/what-affects-gold-price/\">what affects the gold price</a> puts first for a reason.",
+          "Behind the dollar sits Wednesday's message. The Fed did not just hike — it signalled at least two more hikes in 2027, with the dot-plot median at 4.6% by end-2027. Thursday's CPI came in exactly in line (headline -0.1% month on month, 3.7% year on year; core +0.2%, 2.9%), which gave gold no excuse to rally. When the data does not push back against a hawkish Fed, the dollar keeps the pressure on — and Friday is what that pressure looks like.",
+        ],
+      },
+      {
+        heading: "Pakistan angle: Rs389,136, and what buyers should check",
+        paragraphs: [
+          "For buyers in Pakistan, the headline is simple: the official local rate is Rs11,500 a tola cheaper than yesterday. The <a href=\"/gold-price-in-pakistan/\">Pakistan city pages</a> show the APSGJA rate as the headline with live spot as a reference, and the <a href=\"/gold-price-calculator/\">gold price calculator</a> converts it for the purity and weight you are buying. Remember the local rate still sits above the spot conversion — import cost, dealer margin and the open-market dollar are baked in — so a $115 spot fall does not translate rupee-for-rupee.",
+          "One caution before rushing to the bazaar: a single crash day after a breakdown is the most volatile moment in a market, not the safest. The <a href=\"/gold-price-chart/\">gold price chart</a> shows whether $3,666 stabilises or keeps sliding. This is not financial advice — it is the framework: the hold failed, the dollar is driving, and the next sessions decide whether this was a flush or the start of a deeper correction.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the gold rate in Pakistan today?",
+        a: "The APSGJA fixed 24K gold at Rs389,136 per tola on December 11, 2026, down Rs11,500 from Rs400,636 on December 10, with 10 grams at Rs333,621. The local rate sits above the spot conversion because it carries import cost, dealer margin and the open-market dollar rate.",
+      },
+      {
+        q: "Why did gold fall on December 11?",
+        a: "International gold fell $115 to $3,666 an ounce as the US dollar strengthened for a seventh consecutive week, following the Fed's December 9 hike and its signal of more hikes in 2027. Thursday's in-line CPI gave gold no offsetting support.",
+      },
+      {
+        q: "What is the gold price today?",
+        a: "Spot gold is near $3,666 an ounce as of December 11, 2026, down from about $3,783 the day before. The live gold price page updates every minute during market hours.",
+      },
+      {
+        q: "Should I buy gold after the Rs11,500 drop?",
+        a: "That depends on your horizon, and this is not financial advice. A breakdown below $3,735 support means momentum is down until spot stabilises; buyers who need gold soon get a cheaper tola than yesterday, while anyone trading the move should wait for the market to show a floor.",
       },
     ],
   },

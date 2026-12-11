@@ -27,11 +27,11 @@ export interface PakistanLocalRate {
 }
 
 export const PAKISTAN_LOCAL_RATE: PakistanLocalRate = {
-  perTola24K: 384136,
-  changePerTola: 7800,
-  prevPerTola24K: 376336,
-  date: "2026-11-23",
-  dateLabel: "23 Nov 2026",
+  perTola24K: 389136,
+  changePerTola: -11500,
+  prevPerTola24K: 400636,
+  date: "2026-12-11",
+  dateLabel: "11 Dec 2026",
   source: "All Pakistan Sarafa Gems and Jewellers Association (APSGJA)",
 };
 
